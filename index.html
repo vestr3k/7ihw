@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>7I HOMEWORK</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="topbar">
+
+        <div class="brand">
+            <div class="brand-icon">7I</div>
+
+            <div>
+                <h1>7I HOMEWORK</h1>
+                <p>Tracker Tugas Kelas 7I</p>
+            </div>
+        </div>
+
+        <div class="header-actions">
+
+            <button
+                id="loginButton"
+                class="login-button"
+            >
+                ?? Masuk
+            </button>
+
+            <div
+                id="userInfo"
+                class="user-info hidden"
+            >
+                <span id="userName"></span>
+
+                <button
+                    id="logoutButton"
+                    class="logout-button"
+                >
+                    Keluar
+                </button>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <!-- WELCOME -->
+        <section class="welcome">
+
+            <div>
+                <p class="eyebrow">KELAS 7I</p>
+
+                <h2>
+                    Jangan sampai<br>
+                    <span>lupa tugas.</span>
+                </h2>
+
+                <p class="welcome-text">
+                    Lihat semua tugas kelas dan kelola checklist
+                    pribadi kamu di satu tempat.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH & FILTER -->
+        <section class="controls">
+
+            <div class="search-box">
+
+                <span>??</span>
+
+                <input
+                    id="search"
+                    type="text"
+                    placeholder="Cari tugas..."
+                >
+
+            </div>
+
+
+            <select id="typeFilter">
+
+                <option value="all">
+                    Semua jenis
+                </option>
+
+                <option value="PR">
+                    PR
+                </option>
+
+                <option value="Proyek Kelompok">
+                    Proyek Kelompok
+                </option>
+
+                <option value="Proyek Individu">
+                    Proyek Individu
+                </option>
+
+                <option value="Ulangan">
+                    Ulangan
+                </option>
+
+                <option value="Latihan">
+                    Latihan
+                </option>
+
+            </select>
+
+
+            <select id="sort">
+
+                <option value="soon">
+                    Tenggat Terdekat
+                </option>
+
+                <option value="late">
+                    Tenggat Terjauh
+                </option>
+
+                <option value="subject">
+                    Mata Pelajaran
+                </option>
+
+            </select>
+
+        </section>
+
+
+        <!-- HOMEWORK -->
+        <section>
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">TUGAS KELAS</p>
+
+                    <h2>Semua Tugas</h2>
+                </div>
+
+                <span id="homeworkCount">
+                    0 tugas
+                </span>
+
+            </div>
+
+
+            <div
+                id="homeworkList"
+                class="homework-grid"
+            >
+
+                <div class="loading">
+                    Memuat tugas...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL CHECKLIST -->
+        <section
+            id="checklistSection"
+            class="checklist-section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">PRIBADI</p>
+
+                    <h2>Checklist Saya</h2>
+                </div>
+
+            </div>
+
+
+            <div class="checklist-box">
+
+                <div class="add-checklist">
+
+                    <input
+                        id="checklistInput"
+                        type="text"
+                        placeholder="Tambah checklist..."
+                    >
+
+                    <button
+                        id="addChecklist"
+                    >
+                        +
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="checklistList"
+                    class="checklist-list"
+                >
+
+                    <p class="empty-checklist">
+                        Masuk untuk menggunakan checklist pribadi.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            7I HOMEWORK © 2026
+        </p>
+
+    </footer>
+
+
+    <!-- FIREBASE / JAVASCRIPT -->
+
+    <script
+        type="module"
+        src="firebase.js"
+    ></script>
+
+    <script
+        type="module"
+        src="auth.js"
+    ></script>
+
+    <script
+        type="module"
+        src="app.js"
+    ></script>
+
+    <script
+        type="module"
+        src="checklist.js"
+    ></script>
+
+</body>
+</html>
