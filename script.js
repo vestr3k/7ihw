@@ -589,3 +589,33 @@ function escapeHTML(value) {
         );
 
 }
+.admin-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 10px 16px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #ffffff;
+    color: #111827;
+
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.admin-button:hover {
+    background: #f5f5f5;
+    transform: translateY(-1px);
+}
+
+.admin-button span:first-child {
+    font-size: 15px;
+}
