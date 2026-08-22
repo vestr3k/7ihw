@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,51 +17,69 @@
         rel="stylesheet"
     >
 </head>
-<script type="module" src="script.js"></script>
+
 <body>
 
     <!-- HEADER -->
+
     <header class="topbar">
 
         <div class="brand">
-            <div class="brand-icon">7I</div>
+
+            <div class="brand-icon">
+                7I
+            </div>
 
             <div>
                 <h1>7I HOMEWORK</h1>
                 <p>Tracker Tugas Kelas 7I</p>
             </div>
+
         </div>
 
+
         <div class="header-actions">
+
+            <!-- LOGIN -->
 
             <button
                 id="loginButton"
                 class="login-button"
+                type="button"
             >
                 ?? Masuk
             </button>
 
+
+            <!-- ADMIN -->
+
             <button
-    class="admin-button"
-    id="adminButton"
-    type="button"
-    onclick="window.location.href='admin.html'"
->
-    🔒 Admin
-</button>
+                id="adminButton"
+                class="admin-button"
+                type="button"
+                onclick="window.location.href='admin.html'"
+            >
+                🔒 Admin
+            </button>
+
+
+            <!-- USER -->
 
             <div
                 id="userInfo"
                 class="user-info hidden"
             >
+
                 <span id="userName"></span>
 
                 <button
                     id="logoutButton"
                     class="logout-button"
+                    type="button"
                 >
                     Keluar
                 </button>
+
             </div>
 
         </div>
@@ -69,13 +88,19 @@
 
 
     <!-- MAIN -->
+
     <main class="container">
 
+
         <!-- WELCOME -->
+
         <section class="welcome">
 
             <div>
-                <p class="eyebrow">KELAS 7I</p>
+
+                <p class="eyebrow">
+                    KELAS 7I
+                </p>
 
                 <h2>
                     Jangan sampai<br>
@@ -86,17 +111,19 @@
                     Lihat semua tugas kelas dan kelola checklist
                     pribadi kamu di satu tempat.
                 </p>
+
             </div>
 
         </section>
 
 
         <!-- SEARCH & FILTER -->
+
         <section class="controls">
 
             <div class="search-box">
 
-                <span>??</span>
+                <span>🔍</span>
 
                 <input
                     id="search"
@@ -156,14 +183,21 @@
 
 
         <!-- HOMEWORK -->
+
         <section>
 
             <div class="section-heading">
 
                 <div>
-                    <p class="eyebrow">TUGAS KELAS</p>
 
-                    <h2>Semua Tugas</h2>
+                    <p class="eyebrow">
+                        TUGAS KELAS
+                    </p>
+
+                    <h2>
+                        Semua Tugas
+                    </h2>
+
                 </div>
 
                 <span id="homeworkCount">
@@ -188,6 +222,7 @@
 
 
         <!-- PERSONAL CHECKLIST -->
+
         <section
             id="checklistSection"
             class="checklist-section"
@@ -196,9 +231,15 @@
             <div class="section-heading">
 
                 <div>
-                    <p class="eyebrow">PRIBADI</p>
 
-                    <h2>Checklist Saya</h2>
+                    <p class="eyebrow">
+                        PRIBADI
+                    </p>
+
+                    <h2>
+                        Checklist Saya
+                    </h2>
+
                 </div>
 
             </div>
@@ -216,6 +257,7 @@
 
                     <button
                         id="addChecklist"
+                        type="button"
                     >
                         +
                     </button>
@@ -241,6 +283,8 @@
     </main>
 
 
+    <!-- FOOTER -->
+
     <footer>
 
         <p>
@@ -250,7 +294,7 @@
     </footer>
 
 
-    <!-- FIREBASE / JAVASCRIPT -->
+    <!-- JAVASCRIPT -->
 
     <script
         type="module"
@@ -273,4 +317,5 @@
     ></script>
 
 </body>
+
 </html>
